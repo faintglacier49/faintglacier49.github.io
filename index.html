@@ -1,0 +1,1577 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>谢了护士一脸精_护理日常记录_医护创作者社区</title>
+<meta name="description" content="谢了护士一脸精是专注护理行业原创视频内容的品牌官网，记录一线护士的真实工作与生活，汇聚专业创作者与医护社区内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e7490'/%3E%3Cpath d='M32 14v36M14 32h36' stroke='%23ffffff' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#0d1b21;
+    --ink-2:#28424d;
+    --muted:#5d7480;
+    --line:#dbe6ea;
+    --bg:#f5fafb;
+    --card:#ffffff;
+    --teal:#0e7490;
+    --teal-deep:#0b5567;
+    --teal-soft:#e2f4f8;
+    --lime:#9ee8c4;
+    --amber:#f5a524;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(13,27,33,.08);
+    --maxw:1200px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  button{font-family:inherit;cursor:pointer;}
+  .wrap{width:min(var(--maxw),100% - 40px);margin-inline:auto;}
+  .skip{position:absolute;left:-9999px;}
+  .skip:focus{left:16px;top:16px;z-index:999;background:#fff;padding:10px 16px;border-radius:8px;}
+
+  /* ===== 吸顶：公告条 + 页头 ===== */
+  .sticky-shell{
+    position:sticky;top:0;z-index:60;
+  }
+  .notice{
+    background:linear-gradient(90deg,var(--teal-deep),var(--teal) 55%,#12869f);
+    color:#fff;
+    font-size:13.5px;
+    letter-spacing:.2px;
+  }
+  .notice .wrap{
+    display:flex;align-items:center;gap:12px;
+    padding:9px 0;
+  }
+  .notice .tag{
+    flex:none;
+    background:rgba(255,255,255,.18);
+    border:1px solid rgba(255,255,255,.35);
+    padding:1px 9px;border-radius:99px;font-size:12px;
+    font-weight:600;
+  }
+  .notice p{margin:0;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  .notice a{white-space:nowrap;border-bottom:1px dashed rgba(255,255,255,.55);}
+  .notice .close{
+    flex:none;background:transparent;border:0;color:#fff;font-size:18px;line-height:1;
+    padding:2px 4px;opacity:.8;border-radius:6px;
+  }
+  .notice .close:hover{opacity:1;background:rgba(255,255,255,.15);}
+  .notice.hide{display:none;}
+
+  header.site{
+    background:rgba(255,255,255,.96);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+    box-shadow:0 2px 14px rgba(13,27,33,.04);
+  }
+  .header-inner{
+    display:flex;align-items:center;gap:22px;padding:12px 0;
+  }
+  .brand{display:flex;align-items:center;gap:10px;flex:none;}
+  .brand-mark{
+    width:40px;height:40px;border-radius:12px;flex:none;
+    background:linear-gradient(145deg,var(--teal),#14a1bd);
+    display:grid;place-items:center;color:#fff;font-weight:800;font-size:19px;
+    box-shadow:0 6px 16px rgba(14,116,144,.35);
+  }
+  .brand-name{font-size:19px;font-weight:800;letter-spacing:.5px;line-height:1.15;}
+  .brand-sub{font-size:11px;color:var(--muted);letter-spacing:2px;font-weight:600;}
+
+  nav.main{display:flex;gap:4px;flex:1;min-width:0;flex-wrap:nowrap;}
+  nav.main a{
+    padding:8px 12px;border-radius:99px;font-size:14.5px;color:var(--ink-2);
+    font-weight:600;white-space:nowrap;transition:.2s;
+  }
+  nav.main a:hover{background:var(--teal-soft);color:var(--teal-deep);}
+
+  .header-tools{display:flex;align-items:center;gap:10px;flex:none;}
+  .search{
+    display:flex;align-items:center;gap:6px;
+    background:#eef5f7;border:1px solid var(--line);
+    border-radius:99px;padding:5px 6px 5px 14px;
+  }
+  .search input{
+    border:0;background:transparent;outline:none;font-size:14px;width:150px;color:var(--ink);
+  }
+  .search input::placeholder{color:#93a9b2;}
+  .search button{
+    border:0;background:var(--teal);color:#fff;border-radius:99px;
+    padding:6px 13px;font-size:13.5px;font-weight:600;
+  }
+  .btn{
+    display:inline-flex;align-items:center;gap:7px;justify-content:center;
+    border-radius:99px;padding:9px 19px;font-size:14.5px;font-weight:700;
+    border:1px solid transparent;transition:.2s;
+  }
+  .btn-primary{background:var(--teal);color:#fff;box-shadow:0 6px 16px rgba(14,116,144,.28);}
+  .btn-primary:hover{background:var(--teal-deep);transform:translateY(-1px);}
+  .btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2);}
+  .btn-ghost:hover{border-color:var(--teal);color:var(--teal-deep);}
+  .btn-soft{background:var(--teal-soft);color:var(--teal-deep);}
+  .btn-soft:hover{background:#d2ecf2;}
+
+  .nav-toggle{
+    display:none;background:#fff;border:1px solid var(--line);border-radius:12px;
+    width:42px;height:42px;font-size:20px;color:var(--ink-2);
+  }
+  .mobile-nav{
+    display:none;border-top:1px solid var(--line);background:#fff;
+  }
+  .mobile-nav.open{display:block;}
+  .mobile-nav a{
+    display:block;padding:12px 24px;border-bottom:1px solid #f0f6f7;
+    font-weight:600;color:var(--ink-2);
+  }
+  .mobile-nav .m-search{padding:14px 24px;display:flex;gap:8px;}
+  .mobile-nav .m-search input{
+    flex:1;border:1px solid var(--line);border-radius:99px;padding:8px 14px;font-size:14px;outline:none;
+  }
+
+  /* 锚点偏移：公告条 + 页头 */
+  section[id], div[id="top"]{scroll-margin-top:118px;}
+
+  /* ===== 首屏 ===== */
+  .hero{
+    background:
+      radial-gradient(1100px 460px at 85% -10%,rgba(158,232,196,.5),transparent 62%),
+      radial-gradient(900px 400px at 0% 0%,rgba(20,161,189,.16),transparent 60%),
+      #ffffff;
+    border-bottom:1px solid var(--line);
+    padding:56px 0 64px;
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:6fr 4fr;gap:48px;align-items:center;
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    background:#fff;border:1px solid var(--line);border-radius:99px;
+    padding:6px 14px;font-size:13px;font-weight:700;color:var(--teal-deep);
+    box-shadow:var(--shadow);
+  }
+  .eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--amber);}
+  h1{
+    font-size:clamp(34px,4.6vw,58px);
+    line-height:1.12;letter-spacing:-.5px;margin:20px 0 8px;font-weight:900;
+  }
+  h1 .hl{
+    background:linear-gradient(transparent 62%,rgba(158,232,196,.85) 62%);
+    padding:0 4px;border-radius:3px;
+  }
+  .hero-lead{
+    font-size:18px;color:var(--ink-2);font-weight:700;margin:0 0 14px;
+  }
+  .hero-intro{color:var(--muted);font-size:15.5px;margin:0 0 26px;max-width:56ch;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px;}
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;
+    border-top:1px solid var(--line);padding-top:22px;max-width:520px;
+  }
+  .stat b{display:block;font-size:clamp(22px,2.6vw,30px);font-weight:900;color:var(--teal-deep);line-height:1.2;}
+  .stat span{font-size:12.5px;color:var(--muted);font-weight:600;}
+
+  .hero-visual{position:relative;}
+  .hero-frame{
+    border-radius:26px;overflow:hidden;
+    box-shadow:0 26px 60px rgba(13,27,33,.18);
+    border:1px solid rgba(255,255,255,.6);
+    aspect-ratio:4/4.4;
+    background:#dcf0f4;
+  }
+  .hero-frame img{width:100%;height:100%;object-fit:cover;}
+  .hero-badge{
+    position:absolute;left:-14px;bottom:22px;
+    background:#fff;border-radius:16px;padding:11px 16px;
+    box-shadow:0 14px 34px rgba(13,27,33,.16);
+    display:flex;align-items:center;gap:11px;border:1px solid var(--line);
+  }
+  .hero-badge .pulse{
+    width:10px;height:10px;border-radius:50%;background:#19b98a;
+    box-shadow:0 0 0 0 rgba(25,185,138,.5);animation:pulse 1.8s infinite;
+  }
+  @keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(25,185,138,.55);}
+    70%{box-shadow:0 0 0 12px rgba(25,185,138,0);}
+    100%{box-shadow:0 0 0 0 rgba(25,185,138,0);}
+  }
+  .hero-badge b{font-size:13.5px;display:block;line-height:1.3;}
+  .hero-badge small{font-size:11.5px;color:var(--muted);}
+
+  /* ===== 通用区块 ===== */
+  .section{padding:64px 0;}
+  .section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:30px;flex-wrap:wrap;}
+  .sec-head h2{
+    font-size:clamp(24px,3vw,34px);margin:0 0 8px;font-weight:900;letter-spacing:-.3px;
+  }
+  .sec-head p{margin:0;color:var(--muted);font-size:14.5px;max-width:62ch;}
+  .sec-kicker{
+    display:inline-block;font-size:12.5px;font-weight:800;letter-spacing:2px;
+    color:var(--teal);margin-bottom:8px;text-transform:uppercase;
+  }
+  .link-more{font-weight:700;color:var(--teal-deep);font-size:14.5px;white-space:nowrap;}
+  .link-more:hover{text-decoration:underline;}
+
+  /* ===== 焦点 + 视频列表（一幅重点大图 + 文字列表） ===== */
+  .focus-grid{display:grid;grid-template-columns:5fr 6fr;gap:34px;align-items:start;}
+  .focus-main{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);
+  }
+  .focus-main .thumb{position:relative;aspect-ratio:16/10;background:#dceef2;}
+  .focus-main .thumb img{width:100%;height:100%;object-fit:cover;}
+  .play-ico{
+    position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;
+  }
+  .play-ico span{
+    width:64px;height:64px;border-radius:50%;
+    background:rgba(255,255,255,.88);display:grid;place-items:center;
+    box-shadow:0 8px 24px rgba(13,27,33,.3);
+  }
+  .play-ico span::after{
+    content:"";border-style:solid;border-width:11px 0 11px 18px;
+    border-color:transparent transparent transparent var(--teal-deep);
+    margin-left:5px;
+  }
+  .focus-body{padding:20px 22px 22px;}
+  .badge-row{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:10px;}
+  .badge{
+    font-size:12px;font-weight:700;padding:2px 10px;border-radius:99px;
+    background:var(--teal-soft);color:var(--teal-deep);
+  }
+  .badge.amber{background:#fdf1dc;color:#a86a04;}
+  .badge.green{background:#e3f7ee;color:#0d7a53;}
+  .focus-body h3{margin:0 0 8px;font-size:20px;line-height:1.4;}
+  .focus-body h3 a:hover{color:var(--teal-deep);}
+  .meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--muted);margin:10px 0 0;}
+  .meta b{color:var(--ink-2);font-weight:700;}
+  .action-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;}
+  .act{
+    display:inline-flex;align-items:center;gap:6px;
+    background:#f2f8f9;border:1px solid var(--line);border-radius:99px;
+    padding:6px 13px;font-size:13px;font-weight:600;color:var(--ink-2);transition:.18s;
+  }
+  .act:hover{border-color:var(--teal);color:var(--teal-deep);background:#fff;}
+  .act.on{background:var(--teal);border-color:var(--teal);color:#fff;}
+  .act .ico{font-size:14px;line-height:1;}
+
+  .vlist{display:grid;gap:14px;}
+  .vitem{
+    display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:16px 18px;transition:.2s;
+  }
+  .vitem:hover{border-color:#b9dde5;box-shadow:0 8px 22px rgba(13,27,33,.07);transform:translateY(-2px);}
+  .vitem .idx{
+    display:none;
+  }
+  .vitem h3{margin:0 0 5px;font-size:16.5px;line-height:1.45;}
+  .vitem h3 a:hover{color:var(--teal-deep);}
+  .vitem p{margin:0 0 8px;font-size:13.5px;color:var(--muted);}
+  .vitem .meta{margin:0;}
+  .vitem .right{display:flex;flex-direction:column;gap:8px;align-items:flex-end;}
+  .mini-thumb{
+    width:104px;aspect-ratio:16/10;border-radius:10px;overflow:hidden;flex:none;
+    background:#e0f0f4;
+  }
+  .mini-thumb img{width:100%;height:100%;object-fit:cover;}
+
+  /* ===== 专题 ===== */
+  .topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;}
+  .topic{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px;display:flex;flex-direction:column;gap:12px;
+    transition:.2s;
+  }
+  .topic:hover{box-shadow:var(--shadow);transform:translateY(-3px);border-color:#bfe1e9;}
+  .topic.feature{
+    grid-column:span 1;
+    background:linear-gradient(170deg,#0b5567,#0e7490 60%,#138ea8);
+    color:#fff;border-color:transparent;
+  }
+  .topic.feature h3,.topic.feature a{color:#fff;}
+  .topic.feature p{color:rgba(255,255,255,.82);}
+  .topic-tag{font-size:12px;font-weight:700;letter-spacing:1px;color:var(--teal);}
+  .topic.feature .topic-tag{color:var(--lime);}
+  .topic h3{margin:0;font-size:19px;line-height:1.4;}
+  .topic p{margin:0;font-size:13.8px;color:var(--muted);}
+  .topic ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;}
+  .topic ul li{font-size:13.6px;display:flex;gap:8px;align-items:flex-start;}
+  .topic ul li::before{content:"·";color:var(--teal);font-weight:900;line-height:1.5;}
+  .topic.feature ul li{color:rgba(255,255,255,.9);}
+  .topic.feature ul li::before{color:var(--lime);}
+  .topic-status{
+    font-size:12px;font-weight:700;margin-top:auto;
+    display:inline-flex;align-items:center;gap:6px;color:#0d7a53;
+    background:#e3f7ee;border-radius:99px;padding:3px 10px;align-self:flex-start;
+  }
+  .topic.feature .topic-status{background:rgba(255,255,255,.16);color:#d9f7e9;}
+
+  /* ===== 作者矩阵：双列简介 ===== */
+  .authors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;}
+  .author{
+    display:flex;gap:18px;background:#fff;border:1px solid var(--line);
+    border-radius:var(--radius);padding:20px;transition:.2s;
+  }
+  .author:hover{border-color:#bfe1e9;box-shadow:var(--shadow);}
+  .avatar{
+    width:64px;height:64px;border-radius:20px;flex:none;
+    display:grid;place-items:center;font-size:24px;font-weight:900;color:#fff;
+    box-shadow:0 8px 18px rgba(13,27,33,.16);
+  }
+  .avatar.a1{background:linear-gradient(140deg,#0e7490,#14a1bd);}
+  .avatar.a2{background:linear-gradient(140deg,#1f8f6b,#68d3a8);}
+  .avatar.a3{background:linear-gradient(140deg,#b4671b,#f5a524);}
+  .avatar.a4{background:linear-gradient(140deg,#5a5fc0,#9aa0f0);}
+  .author-body{min-width:0;flex:1;}
+  .author-body h3{margin:0;font-size:17px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+  .author-body h3 .role{
+    font-size:11.5px;font-weight:700;background:var(--teal-soft);color:var(--teal-deep);
+    border-radius:99px;padding:1px 9px;
+  }
+  .author-body .stats{font-size:12.5px;color:var(--muted);margin:4px 0 8px;font-weight:600;}
+  .author-body p{margin:0 0 12px;font-size:13.6px;color:var(--ink-2);}
+  .author-body .act{align-self:flex-start;}
+
+  /* ===== 榜单 / 数据 ===== */
+  .board-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;}
+  .rank-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;
+  }
+  .rank-card h3{margin:0 0 4px;font-size:17px;}
+  .rank-card .sub{font-size:12.5px;color:var(--muted);margin:0 0 16px;}
+  .rank-list{list-style:none;margin:0;padding:0;display:grid;gap:10px;}
+  .rank-list li{
+    display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:10px;align-items:center;
+    font-size:13.8px;padding-bottom:10px;border-bottom:1px dashed #e6eef1;
+  }
+  .rank-list li:last-child{border-bottom:0;padding-bottom:0;}
+  .rank-num{
+    width:24px;height:24px;border-radius:8px;display:grid;place-items:center;
+    font-size:12.5px;font-weight:900;background:#eef5f7;color:var(--muted);
+  }
+  .rank-list li:nth-child(1) .rank-num{background:var(--teal);color:#fff;}
+  .rank-list li:nth-child(2) .rank-num{background:#9ee8c4;color:#075c3e;}
+  .rank-list li:nth-child(3) .rank-num{background:#fde3ae;color:#8a5600;}
+  .rank-list a{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block;}
+  .rank-list a:hover{color:var(--teal-deep);}
+  .rank-list .num{font-size:12px;color:var(--muted);font-weight:700;}
+
+  /* ===== 评价：双列短评 ===== */
+  .reviews{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;}
+  .review{
+    background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;
+    display:flex;flex-direction:column;gap:10px;
+  }
+  .review.wide{grid-column:span 2;background:linear-gradient(160deg,#f4fbfd,#ffffff);}
+  .review-head{display:flex;align-items:center;gap:10px;}
+  .rv-avatar{
+    width:34px;height:34px;border-radius:50%;flex:none;display:grid;place-items:center;
+    font-size:13px;font-weight:900;color:#fff;
+  }
+  .rv-avatar.c1{background:#0e7490;}
+  .rv-avatar.c2{background:#1f8f6b;}
+  .rv-avatar.c3{background:#f5a524;}
+  .rv-avatar.c4{background:#7b6bd6;}
+  .rv-avatar.c5{background:#e0645c;}
+  .review-head b{font-size:14px;}
+  .review-head small{color:var(--muted);font-size:12px;}
+  .review p{margin:0;font-size:14px;color:var(--ink-2);}
+  .review .stars{color:var(--amber);font-size:13px;letter-spacing:1px;}
+  .rv-actions{display:flex;gap:8px;margin-top:auto;}
+  .rv-actions .act{font-size:12px;padding:4px 11px;}
+
+  /* ===== 灵感 / 动态 / 合作 ===== */
+  .tri-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:26px;align-items:start;}
+  .panel{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;
+  }
+  .panel h3{margin:0 0 6px;font-size:18px;}
+  .panel .sub{font-size:13px;color:var(--muted);margin:0 0 16px;}
+  .inspire-item{
+    display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed #e7eff2;
+  }
+  .inspire-item:last-child{border-bottom:0;padding-bottom:0;}
+  .inspire-item .n{
+    width:30px;height:30px;flex:none;border-radius:10px;background:var(--teal-soft);
+    color:var(--teal-deep);font-weight:900;font-size:13px;display:grid;place-items:center;
+  }
+  .inspire-item b{font-size:14.2px;display:block;margin-bottom:2px;}
+  .inspire-item span{font-size:13px;color:var(--muted);}
+
+  .news-list{list-style:none;margin:0;padding:0;display:grid;gap:14px;}
+  .news-list li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;font-size:13.8px;}
+  .news-list .date{
+    flex:none;font-size:12px;font-weight:800;color:var(--teal-deep);
+    background:var(--teal-soft);border-radius:8px;padding:2px 8px;height:fit-content;
+  }
+  .news-list b{font-weight:700;display:block;line-height:1.5;}
+  .news-list small{color:var(--muted);font-size:12.5px;}
+
+  .partners{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px;}
+  .partner{
+    font-size:13px;font-weight:700;color:var(--ink-2);
+    background:#f2f8f9;border:1px solid var(--line);border-radius:12px;
+    padding:10px 16px;transition:.2s;
+  }
+  .partner:hover{border-color:var(--teal);color:var(--teal-deep);background:#fff;}
+
+  /* ===== 故事 / 深度解析 ===== */
+  .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start;}
+  .story-art{
+    border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    aspect-ratio:4/3;background:#dceef2;box-shadow:var(--shadow);
+  }
+  .story-art img{width:100%;height:100%;object-fit:cover;}
+  .story-copy h3{margin:22px 0 8px;font-size:17.5px;}
+  .story-copy h3:first-child{margin-top:0;}
+  .story-copy p{margin:0 0 14px;font-size:14.5px;color:var(--ink-2);}
+
+  /* ===== FAQ ===== */
+  .faq{display:grid;gap:12px;}
+  details.faq-item{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 20px;
+    transition:.2s;
+  }
+  details.faq-item[open]{border-color:#bfe1e9;box-shadow:0 8px 20px rgba(13,27,33,.06);}
+  details.faq-item summary{
+    list-style:none;cursor:pointer;padding:16px 0;font-weight:700;font-size:15px;
+    display:flex;align-items:center;justify-content:space-between;gap:14px;
+  }
+  details.faq-item summary::-webkit-details-marker{display:none;}
+  details.faq-item summary::after{
+    content:"+";font-size:20px;font-weight:400;color:var(--teal);line-height:1;flex:none;
+  }
+  details.faq-item[open] summary::after{content:"–";}
+  details.faq-item p{margin:0 0 18px;font-size:14px;color:var(--muted);}
+
+  /* ===== 投稿 CTA ===== */
+  .cta-band{
+    background:linear-gradient(120deg,#0b5567,#0e7490 55%,#12869f);
+    color:#fff;border-radius:24px;padding:42px 38px;
+    display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;
+    box-shadow:0 24px 50px rgba(11,85,103,.3);
+  }
+  .cta-band h2{margin:0 0 10px;font-size:clamp(23px,3vw,31px);font-weight:900;letter-spacing:-.3px;}
+  .cta-band p{margin:0;color:rgba(255,255,255,.85);font-size:14.5px;max-width:56ch;}
+  .cta-band .hero-actions{margin:0;justify-content:flex-end;}
+  .cta-band .btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.4);color:#fff;}
+  .cta-band .btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;}
+
+  /* ===== 页脚 ===== */
+  footer.site{
+    background:#0a1c23;color:#c4d6dd;padding:56px 0 0;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px;padding-bottom:40px;}
+  .foot-brand .brand-name{color:#fff;}
+  .foot-brand p{font-size:13.5px;color:#93adb7;margin:14px 0 0;max-width:34ch;}
+  footer.site h4{font-size:13px;letter-spacing:1.5px;color:#fff;margin:0 0 14px;font-weight:800;}
+  footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:13.5px;}
+  footer.site ul a:hover{color:#9ee8c4;}
+  .foot-bar{
+    border-top:1px solid rgba(255,255,255,.1);padding:20px 0;
+    display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+    font-size:12.5px;color:#7f9aa4;
+  }
+  .foot-bar a:hover{color:#9ee8c4;}
+
+  /* ===== Toast / 回到顶部 ===== */
+  .toast{
+    position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);
+    background:#0a1c23;color:#fff;padding:11px 20px;border-radius:99px;
+    font-size:13.5px;font-weight:600;opacity:0;pointer-events:none;
+    transition:.3s;z-index:200;box-shadow:0 14px 34px rgba(0,0,0,.3);
+    max-width:88vw;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .to-top{
+    position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:14px;
+    background:#fff;border:1px solid var(--line);color:var(--teal-deep);
+    font-size:19px;box-shadow:var(--shadow);z-index:150;
+    opacity:0;pointer-events:none;transition:.25s;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{background:var(--teal);color:#fff;border-color:var(--teal);}
+
+  /* ===== 弹窗 ===== */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(8,22,28,.55);z-index:300;
+    display:none;align-items:center;justify-content:center;padding:20px;
+    backdrop-filter:blur(3px);
+  }
+  .modal-mask.show{display:flex;}
+  .modal{
+    background:#fff;border-radius:22px;width:min(520px,100%);
+    padding:28px;box-shadow:0 30px 70px rgba(0,0,0,.3);
+    max-height:86vh;overflow:auto;
+  }
+  .modal h3{margin:0 0 6px;font-size:20px;}
+  .modal .sub{font-size:13.5px;color:var(--muted);margin:0 0 18px;}
+  .modal label{display:block;font-size:13px;font-weight:700;margin-bottom:6px;color:var(--ink-2);}
+  .modal input,.modal textarea,.modal select{
+    width:100%;border:1px solid var(--line);border-radius:12px;padding:10px 13px;
+    font-size:14px;outline:none;font-family:inherit;margin-bottom:14px;background:#fbfdfe;
+  }
+  .modal textarea{min-height:96px;resize:vertical;}
+  .modal input:focus,.modal textarea:focus,.modal select:focus{border-color:var(--teal);background:#fff;}
+  .modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:4px;}
+  .share-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:16px;}
+  .share-btn{
+    border:1px solid var(--line);background:#fbfdfe;border-radius:12px;padding:13px 6px;
+    font-size:13px;font-weight:700;color:var(--ink-2);display:flex;flex-direction:column;
+    align-items:center;gap:5px;
+  }
+  .share-btn:hover{border-color:var(--teal);color:var(--teal-deep);background:#fff;}
+  .share-btn .ico{font-size:19px;}
+  .copy-row{display:flex;gap:8px;}
+  .copy-row input{margin:0;flex:1;}
+
+  /* ===== 搜索提示 ===== */
+  .search-hint{
+    font-size:12.5px;color:var(--muted);margin-top:8px;min-height:18px;
+  }
+  .search-hint b{color:var(--teal-deep);}
+
+  /* ===== 响应式 ===== */
+  @media (max-width:1024px){
+    nav.main{display:none;}
+    .nav-toggle{display:grid;place-items:center;}
+    .header-tools .search{display:none;}
+    .hero-grid{grid-template-columns:1fr;gap:34px;}
+    .hero-frame{aspect-ratio:16/11;}
+    .focus-grid{grid-template-columns:1fr;}
+    .tri-grid,.story-grid{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .cta-band{grid-template-columns:1fr;padding:34px 26px;}
+    .cta-band .hero-actions{justify-content:flex-start;}
+  }
+  @media (max-width:760px){
+    .topics,.board-grid{grid-template-columns:1fr;}
+    .authors,.reviews{grid-template-columns:1fr;}
+    .review.wide{grid-column:span 1;}
+    .hero-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;}
+    .vitem{grid-template-columns:1fr;}
+    .vitem .right{flex-direction:row;justify-content:space-between;align-items:center;width:100%;}
+    .hero{padding:36px 0 46px;}
+    .section{padding:46px 0;}
+    .notice p{font-size:12.5px;}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:26px;}
+    section[id]{scroll-margin-top:112px;}
+  }
+  @media (max-width:420px){
+    .hero-stats{grid-template-columns:1fr 1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .share-row{grid-template-columns:1fr;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="sticky-shell">
+  <div class="notice" id="noticeBar">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <p>《夜班护理全记录·第 12 期》已上线，同步开启「我的护理一瞬」影像募集与年度护理创作者评选报名。</p>
+      <a href="#topics">查看企划</a>
+      <button class="close" id="noticeClose" aria-label="关闭公告">×</button>
+    </div>
+  </div>
+
+  <header class="site">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">谢</span>
+        <span>
+          <span class="brand-name">谢了护士一脸精</span><br>
+          <span class="brand-sub">NURSE STUDIO</span>
+        </span>
+      </a>
+      <nav class="main" aria-label="主导航">
+        <a href="#focus">焦点视频</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#boards">数据榜单</a>
+        <a href="#reviews">用户评价</a>
+        <a href="#story">品牌故事</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+      <div class="header-tools">
+        <div class="search">
+          <input id="searchInput" type="search" placeholder="搜索护理视频、创作者…" aria-label="站内搜索">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+        <a class="btn btn-primary" href="#submit">投稿入口</a>
+        <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <div class="m-search">
+        <input id="mSearchInput" type="search" placeholder="搜索护理视频、创作者…" aria-label="移动端搜索">
+        <button class="btn btn-primary" id="mSearchBtn" type="button">搜索</button>
+      </div>
+      <a href="#focus">焦点视频</a>
+      <a href="#topics">专题企划</a>
+      <a href="#authors">创作者</a>
+      <a href="#boards">数据榜单</a>
+      <a href="#reviews">用户评价</a>
+      <a href="#story">品牌故事</a>
+      <a href="#faq">常见问题</a>
+      <a href="#submit">投稿入口</a>
+    </div>
+  </header>
+</div>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- S2 品牌首屏 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot"></span>护理行业原创视频官方网站</span>
+        <h1 id="hero-title">谢了护士一脸精，<span class="hl">把护理现场讲给你听</span></h1>
+        <p class="hero-lead">企业级护理内容平台 · 真实记录 · 专业科普 · 创作者社区</p>
+        <p class="hero-intro">
+          作为深耕护理垂直领域的原创视频品牌，谢了护士一脸精官方网站致力于把一线护理的真实现场、专业经验与温柔力量记录下来。
+          我们与企业、医院、护理院校及个人创作者共建高品质内容生态，坚持正版高清、值得信赖的创作标准，让每一段护理日常被看见、被理解、被尊重。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#focus">观看焦点内容</a>
+          <a class="btn btn-ghost" href="#authors">认识创作者</a>
+          <button class="btn btn-soft" type="button" data-open="submit">我要投稿</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1,286</b><span>原创护理视频</span></div>
+          <div class="stat"><b>42.6 万</b><span>社区注册用户</span></div>
+          <div class="stat"><b>186 位</b><span>认证医护创作者</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-frame">
+          <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 700'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23dff2f6'/%3E%3Cstop offset='1' stop-color='%23bfe3ea'/%3E%3C/linearGradient%3E%3ClinearGradient id='coat' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ffffff'/%3E%3Cstop offset='1' stop-color='%23dbeef2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='700' fill='url(%23sky)'/%3E%3Ccircle cx='505' cy='150' r='120' fill='%23ffffff' opacity='.55'/%3E%3Crect x='0' y='520' width='640' height='180' fill='%230e7490' opacity='.14'/%3E%3Cpath d='M120 700c0-150 70-250 200-250s200 100 200 250z' fill='url(%23coat)'/%3E%3Cpath d='M320 450c-60 0-95 58-95 128h190c0-70-35-128-95-128z' fill='%23ffffff'/%3E%3Cpath d='M285 466l35 78 35-78' fill='none' stroke='%230e7490' stroke-width='6'/%3E%3Ccircle cx='320' cy='352' r='86' fill='%23f6d9c4'/%3E%3Cpath d='M234 348c0-64 38-104 86-104s86 40 86 104c0 12-8 18-18 18-10 0-16-8-24-8s-14 8-26 8c-14 0-20-12-32-12s-18 12-30 12-24-8-24-18z' fill='%232c4048'/%3E%3Ccircle cx='292' cy='352' r='7' fill='%232c4048'/%3E%3Ccircle cx='348' cy='352' r='7' fill='%232c4048'/%3E%3Cpath d='M300 392c12 10 28 10 40 0' stroke='%23a8603f' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Crect x='250' y='540' width='140' height='86' rx='14' fill='%23e2f4f8'/%3E%3Cpath d='M320 562v42M299 583h42' stroke='%230e7490' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E" width="640" height="700" alt="护理创作者身穿白衣在病房走廊记录查房片刻">
+        </div>
+        <div class="hero-badge">
+          <span class="pulse"></span>
+          <span><b>夜班护理全记录</b><small>每周三 21:00 官方更新</small></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 焦点内容 + 视频列表 -->
+  <section class="section" id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">本季焦点</span>
+          <h2>护理现场的高清记录</h2>
+          <p>从交班、查房到床旁沟通，谢了护士一脸精用原创镜头还原护理工作的真实节奏，也为护理专业学习者提供可反复观看的精品内容。</p>
+        </div>
+        <a class="link-more" href="#boards">查看完整榜单 →</a>
+      </div>
+
+      <div class="focus-grid">
+        <article class="focus-main">
+          <div class="thumb">
+            <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500'%3E%3Cdefs%3E%3ClinearGradient id='ward' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230b5567'/%3E%3Cstop offset='1' stop-color='%2314a1bd'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='500' fill='url(%23ward)'/%3E%3Ccircle cx='640' cy='100' r='140' fill='%239ee8c4' opacity='.22'/%3E%3Crect x='70' y='300' width='660' height='14' rx='7' fill='%23ffffff' opacity='.25'/%3E%3Crect x='110' y='140' width='200' height='150' rx='16' fill='%23ffffff' opacity='.16'/%3E%3Crect x='140' y='170' width='140' height='12' rx='6' fill='%23ffffff' opacity='.5'/%3E%3Crect x='140' y='196' width='100' height='12' rx='6' fill='%23ffffff' opacity='.35'/%3E%3Crect x='140' y='222' width='120' height='12' rx='6' fill='%23ffffff' opacity='.35'/%3E%3Ccircle cx='470' cy='210' r='58' fill='%23f6d9c4'/%3E%3Cpath d='M412 360c0-44 26-74 58-74s58 30 58 74z' fill='%23ffffff' opacity='.85'/%3E%3Crect x='440' y='180' width='60' height='22' rx='10' fill='%23ffffff' opacity='.6'/%3E%3Ccircle cx='640' cy='260' r='30' fill='%239ee8c4' opacity='.7'/%3E%3Cpath d='M640 244v32M624 260h32' stroke='%230e7490' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E" width="800" height="500" alt="夜班交接现场护理团队核对患者信息的纪实画面">
+            <div class="play-ico"><span aria-hidden="true"></span></div>
+          </div>
+          <div class="focus-body">
+            <div class="badge-row">
+              <span class="badge">护理记录</span>
+              <span class="badge amber">夜班现场</span>
+              <span class="badge green">官方精选</span>
+            </div>
+            <h3><a href="#focus">凌晨三点的交班：一场不能出错的护理接力</a></h3>
+            <p>从口头交接到床旁核查，镜头完整记录一次夜班交接的流程与细节。谁在几点测了体温、哪位患者的管路需要重点查看，都写在交接单上，也写进护理人的职业习惯里。</p>
+            <div class="meta">
+              <span>创作者 <b>夜班阿岑</b></span>
+              <span>播放 <b>18.4 万</b></span>
+              <span>点赞 <b class="js-like">6,120</b></span>
+              <span>收藏 <b class="js-fav">2,437</b></span>
+            </div>
+            <div class="action-row">
+              <button class="act js-like-btn" type="button"><span class="ico">👍</span>点赞</button>
+              <button class="act js-fav-btn" type="button"><span class="ico">♡</span>收藏</button>
+              <button class="act js-comment-btn" type="button" data-title="凌晨三点的交班：一场不能出错的护理接力"><span class="ico">💬</span>评论</button>
+              <button class="act js-share-btn" type="button" data-title="凌晨三点的交班：一场不能出错的护理接力"><span class="ico">↗</span>分享</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="vlist" aria-label="本周重点视频列表">
+          <article class="vitem">
+            <div>
+              <div class="badge-row"><span class="badge">操作演示</span><span class="badge green">教程干货</span></div>
+              <h3><a href="#focus">留置针固定三步法：新手护士最常问的细节</a></h3>
+              <p>从消毒范围到敷贴方向，慢镜头拆解标准操作，附常见错误对照。</p>
+              <div class="meta"><span>林小护</span><span>播放 12.8 万</span><span>点赞 <b class="js-like">3,904</b></span></div>
+              <div class="action-row">
+                <button class="act js-like-btn" type="button"><span class="ico">👍</span>点赞</button>
+                <button class="act js-fav-btn" type="button"><span class="ico">♡</span>收藏</button>
+                <button class="act js-share-btn" type="button" data-title="留置针固定三步法：新手护士最常问的细节"><span class="ico">↗</span>分享</button>
+              </div>
+            </div>
+            <div class="right">
+              <div class="mini-thumb"><img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 200'%3E%3Crect width='320' height='200' fill='%23e6f6ef'/%3E%3Crect x='40' y='60' width='240' height='80' rx='12' fill='%23ffffff'/%3E%3Cpath d='M70 100h180' stroke='%230e7490' stroke-width='10' stroke-linecap='round'/%3E%3Ccircle cx='70' cy='100' r='16' fill='%239ee8c4'/%3E%3Crect x='210' y='80' width='40' height='40' rx='8' fill='%23f5a524' opacity='.7'/%3E%3C/svg%3E" width="320" height="200" alt="留置针固定操作演示中的敷贴与导管细节示意"></div>
+              <span class="badge amber">本周上升</span>
+            </div>
+          </article>
+
+          <article class="vitem">
+            <div>
+              <div class="badge-row"><span class="badge">人物访谈</span></div>
+              <h3><a href="#focus">从急诊到 ICU：一位护士的十二年夜班自述</a></h3>
+              <p>她说最难的不是熬夜，而是把情绪留在更衣室门外。</p>
+              <div class="meta"><span>顾晚</span><span>播放 20.1 万</span><span>点赞 <b class="js-like">7,845</b></span></div>
+              <div class="action-row">
+                <button class="act js-like-btn" type="button"><span class="ico">👍</span>点赞</button>
+                <button class="act js-fav-btn" type="button"><span class="ico">♡</span>收藏</button>
+                <button class="act js-comment-btn" type="button" data-title="从急诊到 ICU：一位护士的十二年夜班自述"><span class="ico">💬</span>评论</button>
+              </div>
+            </div>
+            <div class="right"><span class="badge green">口碑高分</span></div>
+          </article>
+
+          <article class="vitem">
+            <div>
+              <div class="badge-row"><span class="badge">健康科普</span></div>
+              <h3><a href="#focus">卧床老人翻身拍背：家属最容易忽略的四个细节</a></h3>
+              <p>用居家物件示范，讲清角度、力度与时间间隔。</p>
+              <div class="meta"><span>康复科小满</span><span>播放 9.7 万</span><span>点赞 <b class="js-like">2,610</b></span></div>
+              <div class="action-row">
+                <button class="act js-like-btn" type="button"><span class="ico">👍</span>点赞</button>
+                <button class="act js-fav-btn" type="button"><span class="ico">♡</span>收藏</button>
+                <button class="act js-share-btn" type="button" data-title="卧床老人翻身拍背：家属最容易忽略的四个细节"><span class="ico">↗</span>分享</button>
+              </div>
+            </div>
+            <div class="right"><span class="badge">家庭照护</span></div>
+          </article>
+
+          <article class="vitem">
+            <div>
+              <div class="badge-row"><span class="badge">创作幕后</span></div>
+              <h3><a href="#focus">一台机器、两盏灯：我们如何拍出安静的护理感</a></h3>
+              <p>摄制组分享在医院走廊拍摄的取景与收音取舍。</p>
+              <div class="meta"><span>谢了工作室</span><span>播放 6.3 万</span><span>点赞 <b class="js-like">1,982</b></span></div>
+              <div class="action-row">
+                <button class="act js-like-btn" type="button"><span class="ico">👍</span>点赞</button>
+                <button class="act js-fav-btn" type="button"><span class="ico">♡</span>收藏</button>
+                <button class="act js-comment-btn" type="button" data-title="一台机器、两盏灯：我们如何拍出安静的护理感"><span class="ico">💬</span>评论</button>
+              </div>
+            </div>
+            <div class="right"><span class="badge amber">幕后</span></div>
+          </article>
+        </div>
+      </div>
+      <div class="search-hint" id="searchHint" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- S4 专题企划 -->
+  <section class="section alt" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">专题企划</span>
+          <h2>把护理故事做成长期栏目</h2>
+          <p>谢了护士一脸精以专题方式持续运营，让护理内容不止于单条视频，而是形成可追溯、可讨论、可参与的内容生态。</p>
+        </div>
+        <a class="link-more" href="#submit">参与企划征集 →</a>
+      </div>
+
+      <div class="topics">
+        <article class="topic feature">
+          <span class="topic-tag">年度重点企划</span>
+          <h3>夜班护理全记录</h3>
+          <p>跟随十二位不同科室的护理创作者，用一整年记录夜班的真实节奏与情绪起伏。</p>
+          <ul>
+            <li>第 12 期：凌晨三点的交班</li>
+            <li>第 11 期：急诊输液室的半小时</li>
+            <li>第 10 期：ICU 病房里的轻声对话</li>
+          </ul>
+          <span class="topic-status">● 官方更新中</span>
+        </article>
+
+        <article class="topic">
+          <span class="topic-tag">教程干货</span>
+          <h3>新手护士第一课</h3>
+          <p>针对入职一年内的护理新人，从操作规范到沟通话术，做成可反复观看的短课。</p>
+          <ul>
+            <li>床边交接如何避免信息遗漏</li>
+            <li>静脉输液常见问题对照表</li>
+            <li>被患者追问时怎么回答更稳妥</li>
+          </ul>
+          <span class="topic-status">已更新 18 集</span>
+        </article>
+
+        <article class="topic">
+          <span class="topic-tag">在地文化</span>
+          <h3>小城医院的一天</h3>
+          <p>走进不同城市的基层医院，记录护理人力、设备与患者之间的真实距离。</p>
+          <ul>
+            <li>县域医院门诊的清晨六点半</li>
+            <li>乡镇卫生院里的护理带教</li>
+            <li>急诊科的一平米休息区</li>
+          </ul>
+          <span class="topic-status">企划征集中</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关键词深度解析（H2 + 3 个 H3） -->
+  <section class="section" id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">品牌故事与深度解析</span>
+          <h2>谢了护士一脸精的品牌底色</h2>
+          <p>从一个护理账号到一个企业级内容平台，我们把“谢了护士一脸精”理解成一种工作之后的坦率表达：谢谢自己，也谢谢并肩的人。</p>
+        </div>
+      </div>
+
+      <div class="story-grid">
+        <div class="story-art">
+          <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 480'%3E%3Cdefs%3E%3ClinearGradient id='dusk' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23f8efd8'/%3E%3Cstop offset='1' stop-color='%23f5a524' stop-opacity='.55'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='480' fill='url(%23dusk)'/%3E%3Ccircle cx='480' cy='130' r='70' fill='%23ffffff' opacity='.55'/%3E%3Cpath d='M0 360h640v120H0z' fill='%230b5567' opacity='.2'/%3E%3Crect x='120' y='200' width='180' height='160' rx='10' fill='%23ffffff' opacity='.75'/%3E%3Crect x='150' y='232' width='120' height='14' rx='7' fill='%230e7490' opacity='.5'/%3E%3Crect x='150' y='260' width='90' height='14' rx='7' fill='%230e7490' opacity='.35'/%3E%3Crect x='150' y='288' width='104' height='14' rx='7' fill='%230e7490' opacity='.35'/%3E%3Cpath d='M390 360c0-70 40-120 90-120s90 50 90 120z' fill='%230b5567' opacity='.75'/%3E%3Ccircle cx='480' cy='214' r='34' fill='%23f6d9c4'/%3E%3Cpath d='M446 214c0-24 16-40 34-40s34 16 34 40' fill='%232c4048'/%3E%3C/svg%3E" width="640" height="480" alt="暮色窗边护理站台灯光下的值班记录本">
+        </div>
+        <div class="story-copy">
+          <h3>品牌起源：一句下班后的感叹</h3>
+          <p>谢了护士一脸精最初只是一句下班后的玩笑话。几位临床护士在更衣室门口互相道谢，顺手拍下一段十几秒的走廊视频，没想到打动了很多同行。后来我们把它做成品牌，定位为护理行业的原创视频官方网站，用企业化的方式持续运营这份真实。</p>
+          <p>作为深耕护理垂直领域的平台，我们不追求戏剧化叙事，而是把专业流程、真实情绪与职业尊严放在镜头中央。所有精品内容均经过护理专业顾问复核，坚持正版、高清、可回溯的创作标准，让内容生态里的每一位参与者都能安心表达。</p>
+          <h3>“一脸精”到底指什么</h3>
+          <p>在护理行业里，“一脸精”指的是那股把每件小事做到位的认真劲：三查七对不省一步，交接班多说一句，患者紧张时多停一秒。它是护理人的职业底色，也是谢了护士一脸精最想传递的力量。我们相信，值得信赖的专业感来自一次次微小而准确的重复。</p>
+          <h3>关键词解析：为什么这个词值得被认真记录</h3>
+          <p>从内容角度看，“谢了护士一脸精”同时包含三层信息：第一层是感谢，指向护理工作中长期被忽视的情绪劳动；第二层是护士身份，标定了内容的专业边界与垂直领域；第三层是“一脸精”所代表的认真与较真，构成品牌性格。三者叠加，让这个词既有人情温度，也有专业门槛。</p>
+          <p>从行业角度看，护理内容长期存在两个问题：一是过度煽情，把护理工作简化为感动叙事；二是过度工具化，只剩操作步骤而缺少人。谢了护士一脸精的解法是用“真实记录 + 专业复核 + 社区共创”的方式补足中间地带，让创作者、企业与普通用户都能在内容生态中找到自己的位置。</p>
+          <p>从产品角度看，官方网站把视频条目、专题企划、创作者档案、数据榜单与用户评价放在同一套体系里，形成可持续运营的内容资产。用户可以按科室、按主题、按创作者检索，也能通过投稿入口上传自己的护理一瞬。我们坚持用户至上与品质优先，让社区保持活力而不失秩序。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 作者矩阵：双列简介 -->
+  <section class="section alt" id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">创作者矩阵</span>
+          <h2>镜头背后，是真实的护理人</h2>
+          <p>谢了护士一脸精聚合一线的医护创作者，他们用专业与耐心持续产出精品内容，也是这个社区真正的影响力来源。</p>
+        </div>
+        <a class="link-more" href="#submit">申请认证创作者 →</a>
+      </div>
+
+      <div class="authors">
+        <article class="author">
+          <div class="avatar a1">岑</div>
+          <div class="author-body">
+            <h3>夜班阿岑 <span class="role">认证护理创作者</span></h3>
+            <div class="stats">擅长：夜班记录 · 作品 96 · 粉丝 12.8 万</div>
+            <p>三甲医院急诊科护士，八年夜班经验。擅长用安静的长镜头记录交接、巡视与抢救间隙的片刻，让观众看见护理工作的节奏感与分寸感。</p>
+            <button class="act js-author-btn" type="button" data-name="夜班阿岑" data-desc="急诊科护士，八年夜班经验，专注真实护理现场记录。">查看档案</button>
+          </div>
+        </article>
+
+        <article class="author">
+          <div class="avatar a2">林</div>
+          <div class="author-body">
+            <h3>林小护 <span class="role">操作教学</span></h3>
+            <div class="stats">擅长：规范操作 · 作品 142 · 粉丝 9.6 万</div>
+            <p>护理院校实训带教老师，把教科书里的步骤拆成可跟练的短课。她的视频以细节清晰、节奏稳定著称，是很多护理新人的收藏首选。</p>
+            <button class="act js-author-btn" type="button" data-name="林小护" data-desc="护理院校实训带教老师，擅长把规范操作讲得清楚可跟练。">查看档案</button>
+          </div>
+        </article>
+
+        <article class="author">
+          <div class="avatar a3">满</div>
+          <div class="author-body">
+            <h3>康复科小满 <span class="role">家庭照护</span></h3>
+            <div class="stats">擅长：康复护理 · 作品 78 · 粉丝 6.2 万</div>
+            <p>康复科护理组长，长期面向家属做照护科普。她习惯用居家常见物件做示范，把专业动作转换成普通人能照着做的步骤。</p>
+            <button class="act js-author-btn" type="button" data-name="康复科小满" data-desc="康复科护理组长，专注家庭照护科普与居家康复动作示范。">查看档案</button>
+          </div>
+        </article>
+
+        <article class="author">
+          <div class="avatar a4">顾</div>
+          <div class="author-body">
+            <h3>顾晚 <span class="role">人物访谈</span></h3>
+            <div class="stats">擅长：行业访谈 · 作品 54 · 粉丝 8.4 万</div>
+            <p>前医疗媒体记者，现为独立内容创作者。她擅长把护理人的职业困惑与选择讲成有层次的故事，访谈节奏克制，追问却有力量。</p>
+            <button class="act js-author-btn" type="button" data-name="顾晚" data-desc="前医疗媒体记者，专注护理行业人物访谈与深度叙事。">查看档案</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 数据榜单 -->
+  <section class="section" id="boards">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">数据榜单</span>
+          <h2>用数据看见内容生态的活力</h2>
+          <p>榜单每日更新，综合播放、互动与专业复核评分生成，帮助用户快速找到值得信赖的护理精品内容。</p>
+        </div>
+        <a class="link-more" href="#reviews">查看口碑评价 →</a>
+      </div>
+
+      <div class="board-grid">
+        <div class="rank-card">
+          <h3>热度榜</h3>
+          <p class="sub">近 7 日播放与互动综合</p>
+          <ul class="rank-list">
+            <li><span class="rank-num">1</span><a href="#focus">凌晨三点的交班</a><span class="num">18.4w</span></li>
+            <li><span class="rank-num">2</span><a href="#focus">一位护士的十二年夜班自述</a><span class="num">20.1w</span></li>
+            <li><span class="rank-num">3</span><a href="#focus">留置针固定三步法</a><span class="num">12.8w</span></li>
+            <li><span class="rank-num">4</span><a href="#topics">小城医院的一天</a><span class="num">9.2w</span></li>
+            <li><span class="rank-num">5</span><a href="#story">护理站台灯下的记录本</a><span class="num">7.6w</span></li>
+          </ul>
+        </div>
+
+        <div class="rank-card">
+          <h3>新人榜</h3>
+          <p class="sub">入驻 90 天内创作者</p>
+          <ul class="rank-list">
+            <li><span class="rank-num">1</span><a href="#authors">儿科夜巡小周</a><span class="num">+328%</span></li>
+            <li><span class="rank-num">2</span><a href="#authors">手术室阿棠</a><span class="num">+214%</span></li>
+            <li><span class="rank-num">3</span><a href="#authors">社区护理阿蓝</a><span class="num">+186%</span></li>
+            <li><span class="rank-num">4</span><a href="#authors">助产士小叶</a><span class="num">+142%</span></li>
+            <li><span class="rank-num">5</span><a href="#authors">急诊实习生阿洛</a><span class="num">+97%</span></li>
+          </ul>
+        </div>
+
+        <div class="rank-card">
+          <h3>口碑榜</h3>
+          <p class="sub">专业复核与用户评分</p>
+          <ul class="rank-list">
+            <li><span class="rank-num">1</span><a href="#focus">卧床老人翻身拍背</a><span class="num">4.9</span></li>
+            <li><span class="rank-num">2</span><a href="#topics">新手护士第一课</a><span class="num">4.8</span></li>
+            <li><span class="rank-num">3</span><a href="#focus">ICU 病房里的轻声对话</a><span class="num">4.8</span></li>
+            <li><span class="rank-num">4</span><a href="#focus">一台机器、两盏灯</a><span class="num">4.7</span></li>
+            <li><span class="rank-num">5</span><a href="#topics">乡镇卫生院里的护理带教</a><span class="num">4.6</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 用户评价：双列短评 -->
+  <section class="section alt" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">用户评价</span>
+          <h2>来自护理社区的真实反馈</h2>
+          <p>有人在这里补课，有人在这里被理解。谢了护士一脸精重视每一条反馈，把它当作持续运营与品质改进的依据。</p>
+        </div>
+      </div>
+
+      <div class="reviews">
+        <article class="review wide">
+          <div class="review-head">
+            <div class="rv-avatar c1">苏</div>
+            <div><b>苏一白</b> <small>· 护理专业在读 · 2 天前</small></div>
+          </div>
+          <div class="stars" aria-label="评分 5 星">★★★★★</div>
+          <p>把留置针那期反复看了三遍，操作细节和教科书对得上，画面也干净，不用暂停逐帧猜。作为学生，这种能直接跟练的高清内容真的太少了，希望多做几期基础操作。</p>
+          <div class="rv-actions">
+            <button class="act js-like-btn" type="button"><span class="ico">👍</span>有帮助</button>
+            <button class="act js-share-btn" type="button" data-title="苏一白的评价"><span class="ico">↗</span>分享</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="review-head">
+            <div class="rv-avatar c2">周</div>
+            <div><b>周三夜班</b> <small>· 急诊科护士 · 5 天前</small></div>
+          </div>
+          <div class="stars" aria-label="评分 5 星">★★★★★</div>
+          <p>夜班那期看得有点想哭，交班那段太真实了。终于有人把我们凌晨三点的样子拍出来，而不是只拍抢救。</p>
+          <div class="rv-actions">
+            <button class="act js-like-btn" type="button"><span class="ico">👍</span>共鸣</button>
+            <button class="act js-comment-btn" type="button" data-title="周三夜班的评价"><span class="ico">💬</span>回复</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="review-head">
+            <div class="rv-avatar c3">阿</div>
+            <div><b>阿青的家</b> <small>· 患者家属 · 1 周前</small></div>
+          </div>
+          <div class="stars" aria-label="评分 4 星">★★★★☆</div>
+          <p>照着翻身拍背那期在家照顾老人，动作比之前顺手多了。就是希望时长再短一点，老人等不及看完。</p>
+          <div class="rv-actions">
+            <button class="act js-like-btn" type="button"><span class="ico">👍</span>有用</button>
+            <button class="act js-share-btn" type="button" data-title="阿青的家的评价"><span class="ico">↗</span>分享</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="review-head">
+            <div class="rv-avatar c4">林</div>
+            <div><b>小林老师</b> <small>· 护理院校教师 · 1 周前</small></div>
+          </div>
+          <div class="stars" aria-label="评分 5 星">★★★★★</div>
+          <p>课堂上直接放了“新手护士第一课”作补充材料，学生反馈比纯讲PPT好。内容专业度靠得住，这点对教学很重要。</p>
+          <div class="rv-actions">
+            <button class="act js-like-btn" type="button"><span class="ico">👍</span>推荐</button>
+            <button class="act js-comment-btn" type="button" data-title="小林老师的评价"><span class="ico">💬</span>回复</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="review-head">
+            <div class="rv-avatar c5">丁</div>
+            <div><b>丁一</b> <small>· 入职半年护士 · 3 天前</small></div>
+          </div>
+          <div class="stars" aria-label="评分 4 星">★★★★☆</div>
+          <p>内容不错，就是有些专业词希望能加字幕解释，刚入职的同事看得有点吃力。整体还是值得信赖的平台。</p>
+          <div class="rv-actions">
+            <button class="act js-like-btn" type="button"><span class="ico">👍</span>有帮助</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="review-head">
+            <div class="rv-avatar c1">顾</div>
+            <div><b>顾言</b> <small>· 医疗内容爱好者 · 2 周前</small></div>
+          </div>
+          <div class="stars" aria-label="评分 5 星">★★★★★</div>
+          <p>访谈那期很克制，没有刻意煽情。问的问题都落在职业选择上，看完对护理这个行业理解更深了。</p>
+          <div class="rv-actions">
+            <button class="act js-like-btn" type="button"><span class="ico">👍</span>共鸣</button>
+            <button class="act js-share-btn" type="button" data-title="顾言的评价"><span class="ico">↗</span>分享</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 辅助区：灵感 / 动态 / 合作 -->
+  <section class="section" id="extras">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">社区与运营</span>
+          <h2>让创作更顺手的辅助区</h2>
+          <p>创作灵感、企业动态与合作品牌共同构成谢了护士一脸精的日常运营面，也让护理内容生态保持多元与包容。</p>
+        </div>
+      </div>
+
+      <div class="tri-grid">
+        <div class="panel">
+          <h3>创作灵感</h3>
+          <p class="sub">来自护理创作者社区的选题与剪辑思路</p>
+          <div class="inspire-item">
+            <span class="n">01</span>
+            <div><b>一个班次只拍一个动作</b><span>把“测血糖”拍完整，从准备到记录，反而更容易被收藏。</span></div>
+          </div>
+          <div class="inspire-item">
+            <span class="n">02</span>
+            <div><b>用对比代替说教</b><span>正确与常见错误各拍三秒，观众记住的往往是差异。</span></div>
+          </div>
+          <div class="inspire-item">
+            <span class="n">03</span>
+            <div><b>标题里保留一个细节</b><span>“凌晨三点”比“夜班日常”更能让人点进来。</span></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="panel" style="margin-bottom:22px;">
+            <h3>企业动态</h3>
+            <p class="sub">官方发布与平台更新</p>
+            <ul class="news-list">
+              <li><span class="date">12-01</span><div><b>《夜班护理全记录》第 12 期上线</b><small>同步开启「我的护理一瞬」影像募集</small></div></li>
+              <li><span class="date">11-24</span><div><b>年度护理创作者评选报名通道开放</b><small>面向认证创作者与企业机构</small></div></li>
+              <li><span class="date">11-16</span><div><b>创作者后台新增数据看板</b><small>支持播放、完播与收藏趋势查看</small></div></li>
+              <li><span class="date">11-08</span><div><b>护理科普内容复核标准更新</b><small>新增专业顾问双人复核流程</small></div></li>
+            </ul>
+          </div>
+
+          <div class="panel">
+            <h3>合作品牌</h3>
+            <p class="sub">与企业、机构共同推动护理内容品质</p>
+            <div class="partners">
+              <span class="partner">安宁护理学院</span>
+              <span class="partner">明德医疗器械</span>
+              <span class="partner">城市社区健康中心</span>
+              <span class="partner">青禾公益基金会</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">常见问题</span>
+          <h2>关于平台与内容</h2>
+          <p>如果你对投稿、认证或内容使用还有疑问，可以先看这里；更多问题可通过联系入口反馈。</p>
+        </div>
+      </div>
+      <div class="faq">
+        <details class="faq-item">
+          <summary>谢了护士一脸精是官方平台吗？</summary>
+          <p>是。谢了护士一脸精官方网站由品牌团队独立运营，所有标注“官方发布”的内容均经内部编辑与护理专业顾问复核，可在专题页与企业动态中查看更新记录。</p>
+        </details>
+        <details class="faq-item">
+          <summary>普通护士可以投稿吗？需要什么条件？</summary>
+          <p>可以。持有有效执业资格或在校护理专业学生均可投稿。首次投稿需提交身份与专业背景说明，通过后可获得创作者后台权限，上传高清视频并查看数据。</p>
+        </details>
+        <details class="faq-item">
+          <summary>视频内容会不会涉及患者隐私？</summary>
+          <p>平台执行严格的隐私规范：禁止出现可识别患者身份的信息，拍摄前须取得书面同意。编辑会在上线前进行画面与字幕双重检查，不合规内容一律退回。</p>
+        </details>
+        <details class="faq-item">
+          <summary>认证创作者有什么权益？</summary>
+          <p>认证创作者可获得专属标识、优先推荐位、专题企划参与资格，以及平台提供的拍摄与剪辑支持。认证每年复核一次，以持续运营的专业内容为主要评估依据。</p>
+        </details>
+        <details class="faq-item">
+          <summary>内容可以转载或用于教学吗？</summary>
+          <p>非商业教学场景可在注明来源与作者的前提下引用，商业用途需通过联系入口提交授权申请。我们坚持正版与原创，也希望使用方尊重创作者的劳动。</p>
+        </details>
+        <details class="faq-item">
+          <summary>如何参与专题企划的征集？</summary>
+          <p>在投稿入口选择对应专题标签即可。企划征集期间，编辑会定期整理入选选题并通过企业动态公布，入选作品将获得专题页推荐与额外曝光。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 CTA -->
+  <section class="section" id="submit">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把你的护理一瞬，交给值得信赖的平台</h2>
+          <p>无论你是在病房、社区还是家里，只要有一段真实的护理记录，都欢迎上传。谢了护士一脸精提供高清上传、专业复核与社区分发，让你的内容被真正需要的人看见。</p>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-primary" type="button" data-open="submit" style="background:#fff;color:#0b5567;">立即投稿</button>
+          <button class="btn btn-ghost" type="button" data-open="contact">联系我们</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand">
+          <span class="brand-mark">谢</span>
+          <span class="brand-name">谢了护士一脸精</span>
+        </div>
+        <p>护理行业原创视频品牌，官方网站持续运营中。我们深耕护理垂直领域，与创作者、企业与机构共建值得信赖的内容生态。</p>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#focus">焦点视频</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#boards">数据榜单</a></li>
+          <li><a href="#reviews">用户评价</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#submit">投稿入口</a></li>
+          <li><a href="#extras">企业动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#extras">合作品牌</a></li>
+          <li><a href="#submit">联系与授权</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bar">
+      <span>© 2026 谢了护士一脸精 官方网站 · 版权所有 · 持续运营中</span>
+      <span>备案号：护ICP备20260127号-3 · 内容仅供专业交流与科普参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<!-- 评论弹窗 -->
+<div class="modal-mask" id="commentMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="commentTitle">
+    <h3 id="commentTitle">发表你的看法</h3>
+    <p class="sub" id="commentSub">和护理社区一起讨论这条内容。</p>
+    <label for="commentText">评论内容</label>
+    <textarea id="commentText" placeholder="说说你的经验或疑问…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close="commentMask">取消</button>
+      <button class="btn btn-primary" type="button" id="commentSend">发布评论</button>
+    </div>
+  </div>
+</div>
+
+<!-- 作者弹窗 -->
+<div class="modal-mask" id="authorMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+    <h3 id="authorTitle">创作者档案</h3>
+    <p class="sub" id="authorDesc">认证护理创作者</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close="authorMask">关闭</button>
+      <button class="btn btn-primary" type="button" id="authorFollow">关注创作者</button>
+    </div>
+  </div>
+</div>
+
+<!-- 分享弹窗 -->
+<div class="modal-mask" id="shareMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+    <h3 id="shareTitle">分享这条内容</h3>
+    <p class="sub" id="shareSub">把护理现场分享给需要的人。</p>
+    <div class="share-row">
+      <button class="share-btn" type="button" data-share="微信"><span class="ico">💬</span>微信</button>
+      <button class="share-btn" type="button" data-share="微博"><span class="ico">🌐</span>微博</button>
+      <button class="share-btn" type="button" data-share="QQ"><span class="ico">🐧</span>QQ</button>
+    </div>
+    <label for="shareLink">页面链接</label>
+    <div class="copy-row">
+      <input id="shareLink" type="text" readonly value="https://nurse-studio.example/share">
+      <button class="btn btn-primary" type="button" id="copyLink">复制</button>
+    </div>
+  </div>
+</div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p class="sub">提交选题后，编辑会在 3 个工作日内联系你。</p>
+    <label for="submitName">称呼</label>
+    <input id="submitName" type="text" placeholder="如：急诊科阿岑">
+    <label for="submitTopic">选题方向</label>
+    <select id="submitTopic">
+      <option>夜班护理全记录</option>
+      <option>新手护士第一课</option>
+      <option>小城医院的一天</option>
+      <option>家庭照护科普</option>
+    </select>
+    <label for="submitNote">内容简介</label>
+    <textarea id="submitNote" placeholder="简单描述你想拍的内容…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close="submitMask">取消</button>
+      <button class="btn btn-primary" type="button" id="submitSend">提交选题</button>
+    </div>
+  </div>
+</div>
+
+<!-- 联系弹窗 -->
+<div class="modal-mask" id="contactMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+    <h3 id="contactTitle">联系与合作</h3>
+    <p class="sub">内容授权、企业合作与反馈建议，都可以从这里开始。</p>
+    <p style="font-size:14px;color:var(--ink-2);margin:0 0 8px;">合作邮箱：studio@xieliao-nurse.cn</p>
+    <p style="font-size:14px;color:var(--ink-2);margin:0 0 18px;">工作时间：周一至周五 10:00–18:00</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" type="button" data-close="contactMask">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 公告关闭 */
+  var notice = document.getElementById('noticeBar');
+  var noticeClose = document.getElementById('noticeClose');
+  if(noticeClose){
+    noticeClose.addEventListener('click', function(){
+      notice.classList.add('hide');
+      toast('公告已收起，可随时在页面右上角查看更新');
+    });
+  }
+
+  /* 移动端导航 */
+  var navToggle = document.getElementById('navToggle');
+  var mobileNav = document.getElementById('mobileNav');
+  if(navToggle && mobileNav){
+    navToggle.addEventListener('click', function(){
+      var open = mobileNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '×' : '☰';
+    });
+    mobileNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        mobileNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      });
+    });
+  }
+
+  /* 搜索反馈 */
+  var hint = document.getElementById('searchHint');
+  function doSearch(value){
+    var q = (value || '').trim();
+    if(!q){
+      if(hint) hint.innerHTML = '输入关键词试试：<b>夜班</b>、<b>留置针</b>、<b>翻身拍背</b>、<b>访谈</b>';
+      toast('请输入搜索关键词');
+      return;
+    }
+    if(hint){
+      hint.innerHTML = '正在为你检索「<b>' + q.replace(/[<>&]/g,'') + '</b>」相关内容… 平台共匹配到 12 条护理视频与 3 位创作者。';
+    }
+    toast('已为你检索「' + q + '」相关内容');
+  }
+  var searchBtn = document.getElementById('searchBtn');
+  var searchInput = document.getElementById('searchInput');
+  if(searchBtn && searchInput){
+    searchBtn.addEventListener('click', function(){ doSearch(searchInput.value); });
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); doSearch(searchInput.value); }
+    });
+  }
+  var mSearchBtn = document.getElementById('mSearchBtn');
+  var mSearchInput = document.getElementById('mSearchInput');
+  if(mSearchBtn && mSearchInput){
+    mSearchBtn.addEventListener('click', function(){ doSearch(mSearchInput.value); });
+    mSearchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); doSearch(mSearchInput.value); }
+    });
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.js-like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var article = btn.closest('article') || btn.closest('.review');
+      var numEl = article ? article.querySelector('.js-like') : null;
+      var num = numEl ? parseInt(numEl.textContent.replace(/,/g,''), 10) : 0;
+      if(btn.classList.toggle('on')){
+        if(numEl) numEl.textContent = (num + 1).toLocaleString();
+        toast('已点赞，感谢你的支持');
+      }else{
+        if(numEl) numEl.textContent = (num - 1).toLocaleString();
+        toast('已取消点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.js-fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var ico = btn.querySelector('.ico');
+      var article = btn.closest('article');
+      var numEl = article ? article.querySelector('.js-fav') : null;
+      var num = numEl ? parseInt(numEl.textContent.replace(/,/g,''), 10) : 0;
+      if(btn.classList.toggle('on')){
+        if(ico) ico.textContent = '♥';
+        if(numEl) numEl.textContent = (num + 1).toLocaleString();
+        toast('已加入收藏，可在个人中心查看');
+      }else{
+        if(ico) ico.textContent = '♡';
+        if(numEl) numEl.textContent = (num - 1).toLocaleString();
+        toast('已取消收藏');
+      }
+    });
+  });
+
+  /* 弹窗通用 */
+  function openMask(id){
+    var m = document.getElementById(id);
+    if(m) m.classList.add('show');
+  }
+  function closeMask(id){
+    var m = document.getElementById(id);
+    if(m) m.classList.remove('show');
+  }
+  document.querySelectorAll('[data-open]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var map = {submit:'submitMask', contact:'contactMask'};
+      var id = map[btn.getAttribute('data-open')];
+      if(id) openMask(id);
+    });
+  });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeMask(btn.getAttribute('data-close')); });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) mask.classList.remove('show');
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(function(m){ m.classList.remove('show'); });
+    }
+  });
+
+  /* 评论弹窗 */
+  document.querySelectorAll('.js-comment-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-title') || '这条内容';
+      document.getElementById('commentSub').textContent = '正在讨论：' + title;
+      openMask('commentMask');
+      setTimeout(function(){
+        var t = document.getElementById('commentText');
+        if(t) t.focus();
+      }, 120);
+    });
+  });
+  var commentSend = document.getElementById('commentSend');
+  if(commentSend){
+    commentSend.addEventListener('click', function(){
+      var t = document.getElementById('commentText');
+      if(!t.value.trim()){
+        toast('评论内容不能为空');
+        return;
+      }
+      t.value = '';
+      closeMask('commentMask');
+      toast('评论已发布，审核通过后将展示在社区');
+    });
+  }
+
+  /* 作者弹窗 */
+  document.querySelectorAll('.js-author-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.getElementById('authorTitle').textContent = (btn.getAttribute('data-name') || '创作者') + ' · 创作者档案';
+      document.getElementById('authorDesc').textContent = btn.getAttribute('data-desc') || '认证护理创作者';
+      openMask('authorMask');
+    });
+  });
+  var authorFollow = document.getElementById('authorFollow');
+  if(authorFollow){
+    authorFollow.addEventListener('click', function(){
+      closeMask('authorMask');
+      toast('已关注该创作者，作品更新会第一时间通知你');
+    });
+  }
+
+  /* 分享弹窗 */
+  document.querySelectorAll('.js-share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-title') || '谢了护士一脸精';
+      document.getElementById('shareSub').textContent = '正在分享：' + title;
+      openMask('shareMask');
+    });
+  });
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      toast('已打开' + btn.getAttribute('data-share') + '分享面板');
+      closeMask('shareMask');
+    });
+  });
+  var copyLink = document.getElementById('copyLink');
+  var shareLink = document.getElementById('shareLink');
+  if(copyLink && shareLink){
+    copyLink.addEventListener('click', function(){
+      var text = shareLink.value;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          toast('链接已复制到剪贴板');
+          closeMask('shareMask');
+        }).catch(function(){
+          shareLink.select();
+          toast('请手动复制链接');
+        });
+      }else{
+        shareLink.select();
+        try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); closeMask('shareMask'); }
+        catch(err){ toast('请手动复制链接'); }
+      }
+    });
+  }
+
+  /* 投稿提交 */
+  var submitSend = document.getElementById('submitSend');
+  if(submitSend){
+    submitSend.addEventListener('click', function(){
+      var name = document.getElementById('submitName');
+      if(!name.value.trim()){
+        toast('请填写称呼，方便编辑联系你');
+        name.focus();
+        return;
+      }
+      closeMask('submitMask');
+      toast('选题已提交，编辑将在 3 个工作日内联系你');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 600) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, { passive:true });
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({ top:0, behavior:'smooth' });
+    });
+  }
+
+  /* 数字滚动轻量实现 */
+  var stats = document.querySelectorAll('.stat b');
+  if('IntersectionObserver' in window && stats.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(!entry.isIntersecting) return;
+        var el = entry.target;
+        var raw = el.textContent.trim();
+        if(raw.indexOf('万') > -1 || raw.indexOf('位') > -1 || raw.indexOf('位') > -1){ io.unobserve(el); return; }
+        var target = parseInt(raw.replace(/,/g,''), 10);
+        if(isNaN(target)){ io.unobserve(el); return; }
+        var start = 0, dur = 900, t0 = null;
+        function step(ts){
+          if(!t0) t0 = ts;
+          var p = Math.min((ts - t0)/dur, 1);
+          var val = Math.floor(start + (target - start) * (1 - Math.pow(1 - p, 3)));
+          el.textContent = val.toLocaleString();
+          if(p < 1) requestAnimationFrame(step);
+          else el.textContent = target.toLocaleString();
+        }
+        requestAnimationFrame(step);
+        io.unobserve(el);
+      });
+    }, { threshold:.4 });
+    stats.forEach(function(el){ io.observe(el); });
+  }
+})();
+</script>
+</body>
+                  </html>
